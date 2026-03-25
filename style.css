@@ -1,0 +1,39 @@
+body{
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    background-color: green;
+    text-align: center;
+    background-size: cover;
+
+}
+
+h1{
+    color: goldenrod;
+    
+    }
+    p{
+         color: white;
+        font-weight: bold;
+        font-size: medium;
+    }
+
+    #message-el{
+        color: white;
+        font-weight: 900;
+        font-size: medium;
+        font-style: italic;
+    }
+    button{
+        background-color:goldenrod ;
+        color:green;
+        padding: 10px;
+        border-radius: 5%;
+        font-weight: bold;
+        width: 150px;
+        border: none;
+        border-radius: 7px;
+    }
+    .newCard{
+    Margin-top: 10px;
+
+    }
+    
